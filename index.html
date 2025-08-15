@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Conversor de Moedas</h1>
+        <div class="converter">
+            <input type="number" id="valor" placeholder="Digite o valor" />
+            
+            <select id="moedaOrigem">
+                <option value="BRL">Real (R$)</option>
+                <option value="USD">Dólar ($)</option>
+                <option value="EUR">Euro (€)</option>
+            </select>
+
+            <select id="moedaDestino">
+                <option value="USD">Dólar ($)</option>
+                <option value="BRL">Real (R$)</option>
+                <option value="EUR">Euro (€)</option>
+            </select>
+
+            <button onclick="converter()">Converter</button>
+
+            <p id="resultado"></p>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>💻 Desenvolvido por <a href="https://github.com/pdromciel" target="_blank" rel="noopener">pdromciel</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
